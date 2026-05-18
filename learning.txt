@@ -1,0 +1,3 @@
+What I have learned from this course
+
+I have learned how to use the Linux terminal, how to manage files with shell commands, and how to use Git and GitHub for version control!
